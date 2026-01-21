@@ -2,8 +2,6 @@
 
 Aplikasi pencatatan keuangan pintar dengan teknologi AI. Upload struk belanja, dan AI akan mengekstrak data secara otomatis serta menyimpannya untuk pelacakan keuangan.
 
-![Smart Receipt Demo](https://via.placeholder.com/800x400?text=Smart+Receipt+App)
-
 ## ✨ Fitur
 
 - 📸 **Scan Struk Otomatis** - Upload foto struk, AI membaca dan ekstrak data
