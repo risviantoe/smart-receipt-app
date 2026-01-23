@@ -105,9 +105,7 @@ onMounted(loadData);
 
 <template>
   <div class="space-y-6">
-    <!-- Summary Cards -->
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-      <!-- Today -->
       <div
         class="bg-gradient-to-br from-cyan-500 to-blue-600 rounded-2xl p-6 text-white shadow-lg"
       >
@@ -141,7 +139,6 @@ onMounted(loadData);
         </div>
       </div>
 
-      <!-- This Week -->
       <div
         class="bg-gradient-to-br from-purple-500 to-pink-600 rounded-2xl p-6 text-white shadow-lg"
       >
@@ -175,7 +172,6 @@ onMounted(loadData);
         </div>
       </div>
 
-      <!-- This Month -->
       <div
         class="bg-gradient-to-br from-emerald-500 to-teal-600 rounded-2xl p-6 text-white shadow-lg"
       >
@@ -211,7 +207,6 @@ onMounted(loadData);
     </div>
 
     <div class="grid lg:grid-cols-2 gap-6">
-      <!-- Upload Card -->
       <div
         class="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-6"
       >
@@ -324,7 +319,6 @@ onMounted(loadData);
         </button>
       </div>
 
-      <!-- Recent Receipts -->
       <div
         class="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-6"
       >
